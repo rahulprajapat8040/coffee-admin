@@ -31,6 +31,14 @@ export const authApi = {
     });
   },
 
+  saveDeviceToken(token: string) {
+    return request({
+      url: `${API_ENDPOINTS.AUTH}/save-token`,
+      data: { token },
+      method: "PATCH",
+    });
+  },
+
   me() {
     return request<IApiResponse<ILoggedInUser>>({
       url: "/auth/me",

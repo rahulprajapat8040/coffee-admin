@@ -1,8 +1,13 @@
 import { Outlet } from "react-router-dom"
 import { AppSidebar } from "./app-sidebar"
 import { AppHeader } from "./app-header";
+import { useEffect } from "react";
+import { initializeNotifications } from "@/firebase/notification-setup";
 
 export const AppLayout = ()=> {
+  useEffect(() => {
+    initializeNotifications();
+  }, []);
     return (
       <div className="flex h-screen w-full overflow-hidden">
         <AppSidebar />

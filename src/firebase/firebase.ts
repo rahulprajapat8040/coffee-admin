@@ -13,3 +13,4 @@ export async function getFirebaseMessaging() {
 
     return getMessaging(firebaseApp);
 }
+
